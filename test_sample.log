@@ -1,0 +1,10 @@
+2026-01-25 12:34:56.789 ERROR auth: failed login for user=bob from 192.168.1.5
+2026-01-25 12:35:10.123 ERROR auth: failed login for user=alice from 10.0.0.2
+2026-01-25 12:35:25.456 ERROR auth: failed login for user=charlie from 172.16.0.1
+2026-01-25 12:36:00.789 WARN payments: timeout contacting gateway at 10.0.0.1
+2026-01-25 12:36:15.123 WARN payments: timeout contacting gateway at 10.0.0.2
+2026-01-25 12:36:30.456 INFO api: request completed successfully
+2026-01-25 12:36:45.789 ERROR api: timeout connecting to 192.168.1.100 after 5000ms
+2026-01-25 12:37:00.123 ERROR api: timeout connecting to 10.20.30.40 after 5500ms
+2026-01-25 12:37:15.456 WARN database: slow query detected id=550e8400-e29b-41d4-a716-446655440000
+2026-01-25 12:37:30.789 WARN database: slow query detected id=550e8400-e29b-41d4-a716-446655440001

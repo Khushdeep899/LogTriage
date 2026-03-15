@@ -1,0 +1,30 @@
+2026-01-25 11:00:15.234 ERROR service-registry: failed to register service name=order-api version=3.1.0 instance_id=i-0a1b2c3d4e5f6g7h8
+2026-01-25 11:00:32.567 ERROR service-registry: failed to register service name=user-api version=2.5.0 instance_id=i-0a1b2c3d4e5f6g7h9
+2026-01-25 11:01:10.123 WARN service-registry: service health check failed service=payment-api instance_id=i-0x9y8z7w6v5u4t3s2
+2026-01-25 11:01:25.456 WARN service-registry: service health check failed service=notification-api instance_id=i-0x9y8z7w6v5u4t3s3
+2026-01-25 11:02:00.890 ERROR service-registry: circuit breaker open for service=catalog-api health_check_failures=5
+2026-01-25 11:02:42.789 INFO service-registry: service registered successfully service=inventory-api
+2026-01-25 11:03:15.234 CRITICAL deployment: rollout failed deployment=v2.1.0 region=us-east-1 pods_failed=3
+2026-01-25 11:03:32.567 CRITICAL deployment: rollout failed deployment=v2.1.0 region=us-west-2 pods_failed=2
+2026-01-25 11:04:10.123 ERROR deployment: image pull failed image=myrepo/service:v2.0.0 registry_error=unauthorized
+2026-01-25 11:04:25.456 ERROR deployment: image pull failed image=myrepo/worker:v1.5.0 registry_error=unauthorized
+2026-01-25 11:05:00.890 WARN deployment: resource quota exceeded namespace=production cpu_limit=800 cpu_used=850
+2026-01-25 11:05:42.789 INFO deployment: pod scheduled successfully pod_name=app-pod-xyz123 node=worker-01
+2026-01-25 11:06:15.234 ERROR ingress: ssl certificate expired domain=api.example.com expiry_date=2026-01-24
+2026-01-25 11:06:32.567 ERROR ingress: ssl certificate expired domain=web.example.com expiry_date=2026-01-24
+2026-01-25 11:07:10.123 WARN ingress: rate limit exceeded client_ip=203.0.113.100 requests_per_sec=1500
+2026-01-25 11:07:25.456 WARN ingress: rate limit exceeded client_ip=198.51.100.50 requests_per_sec=1600
+2026-01-25 11:08:00.890 ERROR ingress: backend server unavailable backend_ip=10.10.10.10 port=8080
+2026-01-25 11:08:42.789 INFO ingress: traffic routed successfully dest=service-pool-01 weight=50
+2026-01-25 11:09:15.234 ERROR monitoring: metric collection failed metric=cpu_usage collector_id=prometheus-01 error=connection_timeout
+2026-01-25 11:09:32.567 ERROR monitoring: metric collection failed metric=memory_usage collector_id=prometheus-02 error=connection_timeout
+2026-01-25 11:10:10.123 WARN monitoring: alert threshold breached metric=disk_usage value=87 threshold=85
+2026-01-25 11:10:25.456 WARN monitoring: alert threshold breached metric=error_rate value=0.15 threshold=0.10
+2026-01-25 11:11:00.890 CRITICAL monitoring: monitoring system down detector_id=detector-prod-01
+2026-01-25 11:11:42.789 INFO monitoring: alert resolved alert_id=alert-12345 duration_min=45
+2026-01-25 11:12:15.234 ERROR backup: backup failed destination=s3://backups/db backup_id=backup-20260125-001 error=access_denied
+2026-01-25 11:12:32.567 ERROR backup: backup failed destination=s3://backups/logs backup_id=backup-20260125-002 error=access_denied
+2026-01-25 11:13:10.123 WARN backup: backup slower than expected duration_sec=3600 threshold_sec=1800
+2026-01-25 11:13:25.456 INFO backup: backup completed successfully backup_id=backup-20260125-003 size_gb=250
+2026-01-25 11:14:00.890 DEBUG security: api key rotation started key_pool_size=5000
+2026-01-25 11:14:42.789 INFO security: suspicious activity detected source_ip=192.0.2.100 pattern=port_scan

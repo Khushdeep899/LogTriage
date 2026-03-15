@@ -1,0 +1,44 @@
+2026-01-25 10:15:32.456 ERROR auth: failed login for user=alice from 192.168.1.10 after 3 retries
+2026-01-25 10:15:45.123 ERROR auth: failed login for user=bob from 10.20.30.40 after 3 retries
+2026-01-25 10:16:02.789 ERROR auth: failed login for user=charlie from 172.16.0.50 after 3 retries
+2026-01-25 10:16:15.234 ERROR auth: failed login for user=alice from 192.168.1.10 after 3 retries
+2026-01-25 10:16:28.567 ERROR auth: failed login for user=david from 10.50.60.70 after 3 retries
+2026-01-25 10:16:42.890 ERROR auth: session timeout for user=eve from 203.0.113.5 id=550e8400-e29b-41d4-a716-446655440000
+2026-01-25 10:17:00.123 ERROR auth: session timeout for user=frank from 198.51.100.10 id=550e8400-e29b-41d4-a716-446655440001
+2026-01-25 10:17:15.456 WARN auth: brute force detected from 192.168.1.100 (5 attempts in 60s)
+2026-01-25 10:17:32.789 WARN auth: brute force detected from 10.20.30.50 (8 attempts in 60s)
+2026-01-25 10:18:00.000 INFO auth: successful login for user=grace from 192.168.1.20
+2026-01-25 10:18:15.234 WARN payments: timeout contacting payment gateway at 10.1.2.3 after 5000ms
+2026-01-25 10:18:32.567 WARN payments: timeout contacting payment gateway at 10.1.2.4 after 5200ms
+2026-01-25 10:18:50.890 WARN payments: timeout contacting payment gateway at 10.1.2.5 after 4900ms
+2026-01-25 10:19:10.123 ERROR payments: payment processing failed amount=150.50 txn_id=abc123def456 user=henry
+2026-01-25 10:19:25.456 ERROR payments: payment processing failed amount=75.25 txn_id=xyz789pqr123 user=iris
+2026-01-25 10:19:42.789 CRITICAL payments: database connection lost for payments service
+2026-01-25 10:20:00.000 INFO payments: transaction completed id=550e8400-e29b-41d4-a716-446655440002
+2026-01-25 10:20:15.234 ERROR api: timeout connecting to backend at 192.168.100.10 after 5000ms
+2026-01-25 10:20:32.567 ERROR api: timeout connecting to backend at 192.168.100.20 after 5150ms
+2026-01-25 10:20:50.890 ERROR api: timeout connecting to backend at 192.168.100.30 after 4950ms
+2026-01-25 10:21:10.123 ERROR api: null pointer exception in module=user_service version=2.1.0
+2026-01-25 10:21:25.456 ERROR api: null pointer exception in module=order_service version=1.5.3
+2026-01-25 10:21:42.789 WARN api: high latency detected endpoint=/api/users latency_ms=3456
+2026-01-25 10:22:00.000 WARN api: high latency detected endpoint=/api/orders latency_ms=3200
+2026-01-25 10:22:15.234 INFO api: request completed successfully for user=jack path=/api/health
+2026-01-25 10:22:32.567 ERROR database: slow query detected query_hash=abc123def456def789 duration_ms=8500
+2026-01-25 10:22:50.890 ERROR database: slow query detected query_hash=xyz789pqr123pqr456 duration_ms=9200
+2026-01-25 10:23:10.123 WARN database: connection pool exhausted active=98 max=100
+2026-01-25 10:23:25.456 WARN database: connection pool exhausted active=99 max=100
+2026-01-25 10:23:42.789 ERROR database: replication lag detected primary_lag_ms=5000 replica_id=replica-01
+2026-01-25 10:24:00.000 CRITICAL database: master node unreachable ip=10.100.1.50 port=3306
+2026-01-25 10:24:15.234 INFO database: backup completed size_gb=450 duration_min=12
+2026-01-25 10:24:32.567 ERROR cache: redis connection timeout host=10.200.1.10 port=6379 timeout_ms=5000
+2026-01-25 10:24:50.890 ERROR cache: redis connection timeout host=10.200.1.20 port=6379 timeout_ms=5100
+2026-01-25 10:25:10.123 WARN cache: cache hit ratio low ratio=0.35 threshold=0.60
+2026-01-25 10:25:25.456 WARN cache: eviction rate high evicted_keys=15000 in_60s
+2026-01-25 10:25:42.789 ERROR cache: memory exhausted current_used_mb=1024 max_mb=1024
+2026-01-25 10:26:00.000 INFO cache: cache flush completed keys_removed=5000
+2026-01-25 10:26:15.234 WARN queue: message processing delay detected queue_name=notifications delay_seconds=120
+2026-01-25 10:26:32.567 WARN queue: message processing delay detected queue_name=emails delay_seconds=150
+2026-01-25 10:26:50.890 ERROR queue: dead letter queue threshold exceeded queue=failed_jobs count=500
+2026-01-25 10:27:10.123 ERROR queue: consumer crashed worker_id=worker-03 error=OutOfMemory
+2026-01-25 10:27:25.456 INFO queue: message delivered id=msg-12345 destination=user-service
+2026-01-25 10:27:42.789 DEBUG queue: message queued id=msg-12346 size_bytes=2048
